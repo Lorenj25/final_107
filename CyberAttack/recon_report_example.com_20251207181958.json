@@ -1,0 +1,115 @@
+{
+  "target": "example.com",
+  "timestamp": "2025-12-07T18:19:58.263Z",
+  "reconnaissance": {
+    "ip_address": "23.192.228.80",
+    "reverse_dns": [
+      "a23-192-228-80.deploy.static.akamaitechnologies.com"
+    ],
+    "port_scan": [
+      {
+        "port": 80,
+        "service": "HTTP",
+        "status": "open"
+      },
+      {
+        "port": 443,
+        "service": "HTTPS",
+        "status": "open"
+      }
+    ],
+    "http_headers": {},
+    "directories": [
+      {
+        "path": "/admin",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/administrator/",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/login",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/user",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/users",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/api",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/api/v1",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/config",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/backup",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/backups",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/test",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/tmp",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/upload",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/uploads",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/images",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/js",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/css",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/.git",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/.env",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/web.config",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/config.php",
+        "status_code": "\"000\""
+      },
+      {
+        "path": "/database.sql",
+        "status_code": "\"000\""
+      }
+    ]
+  },
+  "vulnerabilities": [],
+  "notes": []
+}

@@ -1,0 +1,32 @@
+{
+  "name": "security-assessment-platform",
+  "version": "1.0.0",
+  "description": "Blue Team / Red Team / Purple Team Security Assessment Web Platform",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore",
+    "format": "prettier --write \"src/**/*.{js,vue,css}\""
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "@supabase/supabase-js": "^2.38.0",
+    "axios": "^1.5.0",
+    "vue-router": "^4.2.4",
+    "pinia": "^2.1.5",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.5.0",
+    "@vue/test-utils": "^2.4.1",
+    "vitest": "^0.34.4",
+    "eslint": "^8.50.0",
+    "prettier": "^3.0.3",
+    "@vue/eslint-config-prettier": "^9.0.0"
+  }
+}
